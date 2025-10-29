@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        font-family: "Courier New", Courier, monospace;
+      }
+      .form_container {
+        width: 300px;
+        margin-bottom: 40px;
+      }
+      label {
+        display: block;
+        margin-top: 10px;
+      }
+      input,
+      select,
+      textarea {
+        width: 100%;
+        padding: 8px;
+        margin-top: 5px;
+        box-sizing: border-box;
+      }
+      submit-btn {
+        margin-top: 15px;
+        padding: 10px 15px;
+        background-color: #4caf50;
+        color: white;
+        border: none;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Login Form -->
+    <div class="form-container">
+      <h2>Login Form</h2>
+      <form action="#" method="post">
+        <label for="username">Username: </label>
+        <input type="text" id="username" name="username" required />
+        <label for="password">Password: </label>
+        <input type="password" id="password" name="password" required />
+        <button type="submit" class="submit-btn">Login</button>
+      </form>
+    </div>
+
+    <!--Registration Form-->
+    <div class="form_container">
+      <h2>Registration Form</h2>
+      <form action="#" method="post">
+        <label for="fullname">Full Name: </label>
+        <input type="text" id="fullname" name="fullname" required />
+        <label for="email">Email: </label>
+        <input type="email" id="email" name="email" required />
+        <label for="dob">Date of Birth:</label>
+        <input type="date" id="dob" name="dob" required />
+        <label>Gender: </label>
+        <input type="radio" id="male" name="gender" value="male" />
+        <label for="male" style="display: inline">Male</label>
+        <input type="radio" id="female" name="gender" value="female" />
+        <label for="female" style="display: inline">Female</label>
+        <label for="country">country</label>
+        <select id="country" name="country" id="country">
+          <option value="usa">United States</option>
+          <option value="canada">Canada</option>
+          <option value="uk">United Kingdom</option>
+          <option value="australia">Australia</option>
+        </select>
+        <label for="bio">Short Bio: </label>
+        <textarea id="bio" name="bio" rows="4" cols="30"></textarea>
+        <label>
+          <input type="checkbox" id="terms" name="terms" required />
+          I agree to the Terms and Conditions
+        </label>
+        <button type="submit" class="submit-btn">Register</button>
+      </form>
+    </div>
+
+    <!--Embedded Media Section-->
+    <div class="media">
+      <h2>Audio Example</h2>
+      <audio controls>
+        <source src="sample-audio.mp3" type="audio/mpeg" />
+        Your browser does not support the audio element.
+      </audio>
+      <h2>Video Example</h2>
+      <video width="320" height="240" controls>
+        <source src="sample-video.mp4" type="video/mp4" />
+        Your browser does not support the video tag.
+      </video>
+      <h2>iFrame Example</h2>
+      <iframe
+        src="https://www.example.com"
+        width="600"
+        height="400"
+        title="Example iFrame"
+      >
+        Your browser does not support iframes.
+      </iframe>
+    </div>
+  </body>
+</html>
